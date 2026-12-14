@@ -1,0 +1,15 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.sln
+*.blend1
+*.blend2
+__pycache__/
+*.pdb
+*.log
+.vscode/
+*.user
+*.bak
+
